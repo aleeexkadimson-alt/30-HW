@@ -1,0 +1,1 @@
+# def get_purchase_total(price, quantity, discount=0):
