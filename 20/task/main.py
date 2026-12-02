@@ -1,0 +1,1 @@
+# def get_trip_cost(distance, consumption, fuel_price):
